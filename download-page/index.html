@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Download Sri Renukamba Production Build</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+        
+        .container {
+            background: white;
+            border-radius: 24px;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+            padding: 3rem;
+            max-width: 600px;
+            width: 100%;
+            text-align: center;
+        }
+        
+        .icon {
+            font-size: 4rem;
+            margin-bottom: 1rem;
+        }
+        
+        h1 {
+            color: #333;
+            font-size: 2rem;
+            margin-bottom: 0.5rem;
+        }
+        
+        .subtitle {
+            color: #666;
+            font-size: 1.1rem;
+            margin-bottom: 2rem;
+        }
+        
+        .file-info {
+            background: #f7fafc;
+            border-radius: 16px;
+            padding: 2rem;
+            margin: 2rem 0;
+        }
+        
+        .file-info-item {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 0.75rem 0;
+            border-bottom: 1px solid #e2e8f0;
+        }
+        
+        .file-info-item:last-child {
+            border-bottom: none;
+        }
+        
+        .file-info-label {
+            color: #666;
+            font-weight: 600;
+        }
+        
+        .file-info-value {
+            color: #333;
+        }
+        
+        .status-badge {
+            display: inline-block;
+            background: #48bb78;
+            color: white;
+            padding: 0.25rem 0.75rem;
+            border-radius: 20px;
+            font-size: 0.9rem;
+            font-weight: 600;
+        }
+        
+        .download-btn {
+            display: inline-block;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 1.25rem 3rem;
+            font-size: 1.2rem;
+            font-weight: 600;
+            border-radius: 12px;
+            text-decoration: none;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 15px rgba(102, 126, 234, 0.4);
+            margin-top: 1rem;
+        }
+        
+        .download-btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 25px rgba(102, 126, 234, 0.6);
+        }
+        
+        .download-btn:active {
+            transform: translateY(-1px);
+        }
+        
+        .features {
+            margin-top: 2rem;
+            text-align: left;
+        }
+        
+        .features h3 {
+            color: #333;
+            margin-bottom: 1rem;
+            font-size: 1.1rem;
+        }
+        
+        .features ul {
+            list-style: none;
+            padding: 0;
+        }
+        
+        .features li {
+            padding: 0.5rem 0;
+            color: #666;
+            display: flex;
+            align-items: center;
+        }
+        
+        .features li:before {
+            content: "✓";
+            color: #48bb78;
+            font-weight: bold;
+            margin-right: 0.75rem;
+            font-size: 1.2rem;
+        }
+        
+        .footer {
+            margin-top: 2rem;
+            padding-top: 1.5rem;
+            border-top: 1px solid #e2e8f0;
+            color: #666;
+            font-size: 0.9rem;
+        }
+        
+        .github-link {
+            color: #667eea;
+            text-decoration: none;
+            font-weight: 600;
+        }
+        
+        .github-link:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="icon">📦</div>
+        <h1>Sri Renukamba Associates</h1>
+        <p class="subtitle">Production Build Ready</p>
+        
+        <div class="file-info">
+            <div class="file-info-item">
+                <span class="file-info-label">File Name</span>
+                <span class="file-info-value">sri-renukamba-production-build.zip</span>
+            </div>
+            <div class="file-info-item">
+                <span class="file-info-label">File Size</span>
+                <span class="file-info-value">2.2 MB</span>
+            </div>
+            <div class="file-info-item">
+                <span class="file-info-label">Status</span>
+                <span class="status-badge">✓ Ready</span>
+            </div>
+        </div>
+        
+        <a href="sri-renukamba-production-build.zip" download class="download-btn">
+            ⬇️ Download Build Package
+        </a>
+        
+        <div class="features">
+            <h3>📋 What's Included:</h3>
+            <ul>
+                <li>Production-optimized server bundle (827 KB)</li>
+                <li>Optimized static assets (HTML, CSS, JS, images)</li>
+                <li>Docker configuration files</li>
+                <li>Complete deployment guide</li>
+                <li>Heroku & Railway configs</li>
+                <li>Comprehensive documentation</li>
+            </ul>
+        </div>
+        
+        <div class="footer">
+            <p>Built with ❤️ for Sri Renukamba Associates</p>
+            <p style="margin-top: 0.5rem;">
+                GitHub: <a href="https://github.com/shakti666crm-dev/sri-renukamba" class="github-link" target="_blank">shakti666crm-dev/sri-renukamba</a>
+            </p>
+        </div>
+    </div>
+</body>
+</html>
